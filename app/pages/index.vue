@@ -1,6 +1,7 @@
 <template>
   <div>
     home
+    <Murtazo />
   </div>
 </template>
 
